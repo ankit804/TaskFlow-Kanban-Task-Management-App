@@ -1,0 +1,18 @@
+.sidebar{
+    max-width: 18%;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 2rem;
+    
+    border: 1px solid var(--border);
+}
+
+.navlist{
+    display: flex;
+    flex-direction: column;
+    margin-top: 2%;
+}
+
+.navlist a{
+    text-decoration: none;
+}

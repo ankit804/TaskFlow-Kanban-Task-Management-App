@@ -1,0 +1,16 @@
+:root {
+  --primary: #C34D75;
+  --primary-light: #FCEEF3;
+  --text-primary: #382832;
+  --background: #FFF9FB;
+  --surface: #FFFFFF;
+  --border: #F4DCE6;
+}
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
