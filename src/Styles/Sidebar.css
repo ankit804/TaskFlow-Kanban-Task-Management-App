@@ -1,18 +1,128 @@
-.sidebar{
-    max-width: 18%;
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
-    padding: 2rem 2rem;
-    
-    border: 1px solid var(--border);
+    padding: 2rem 1.25rem;
+    box-sizing: border-box;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, sans-serif;
+
+    background-color: var(--surface);
+    border-right: 1px solid var(--border);
 }
 
-.navlist{
+.head-logo {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.head-logo span {
+    display: flex;
+    align-items: center;
+    color: var(--primary);
+    font-size: 2rem;
+}
+
+.navlist {
     display: flex;
     flex-direction: column;
-    margin-top: 2%;
+    gap: 0.5rem;
+    margin-top: 3rem;
+    padding: 0;
+    list-style: none;
 }
 
-.navlist a{
+.navlist a {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    border-radius: 10px;
     text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    transition: background-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.navlist a span {
+    display: flex;
+    align-items: center;
+    font-size: 1.3rem;
+}
+
+
+.navlist a:hover {
+    background-color: var(--primary-light);
+    color: var(--primary);
+}
+
+
+.navlist a.active {
+    background-color: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.user {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 0.75rem;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.user:hover {
+    background-color: var(--primary-light);
+}
+
+.user span {
+    display: flex;
+    align-items: center;
+    font-size: 2rem;
+    color: var(--primary);
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.name {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.role {
+    font-size: 0.8rem;
+    color: #887984;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        width: 210px;
+        padding: 1.5rem 1rem;
+    }
+
+    .head-logo {
+        font-size: 1.5rem;
+    }
+
+    .navlist a {
+        font-size: 0.9rem;
+        gap: 0.75rem;
+    }
 }
