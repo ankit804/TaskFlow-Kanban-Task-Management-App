@@ -1,0 +1,124 @@
+
+.top-bar {
+    width: 82%;
+    height: 80px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    border-bottom: 1px solid var(--border);
+    background: var(--background);
+    box-sizing: border-box;
+}
+
+.top-bar-active{
+    background: var(--dark-background);
+}
+.top-bar .search {
+    width: 350px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search:focus-within {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.search span {
+    display: flex;
+    align-items: center;
+    font-size: 21px;
+    color: var(--text-secondary);
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.search input::placeholder {
+    color: var(--text-secondary);
+}
+
+.user-side {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.user-side button {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.user-side button:hover {
+    background: var(--hover);
+}
+
+.notification,
+.set-mode {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--primary);
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .top-bar {
+        width: 100%;
+        padding: 0 1rem;
+    }
+
+    .top-bar .search {
+        width: 55%;
+    }
+
+    .user-side {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-bar .search {
+        width: auto;
+        flex: 1;
+    }
+
+    .search input {
+        min-width: 0;
+    }
+
+    .user-side {
+        gap: 5px;
+    }
+}

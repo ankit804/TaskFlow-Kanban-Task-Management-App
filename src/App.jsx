@@ -1,7 +1,12 @@
 import Router from "./Routers/Router"
-function App() {
+import "./App.css"
+function App({isDark}) {
+
   return (<>
+  <div className={isDark ? "app-active": "app" }>
     <Router />
+  </div>
+    
   </>)
 }
 
