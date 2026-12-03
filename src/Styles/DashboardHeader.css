@@ -1,0 +1,30 @@
+.dash-head {
+    padding: 2rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+.text {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, sans-serif;
+}
+
+.text h1{
+    color: var(--text-primary);
+}
+
+.btn button{
+    padding: 1rem;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease,
+                font 0.3s ease;
+}
+
+.btn button:hover{
+    background-color: #c5a8b1;
+    font-size: 16px;
+}

@@ -1,4 +1,14 @@
 .main-layout{
     width: 100%;
+    min-height: 100vh;
     display: flex;
+}
+
+.sidepart{
+    flex: 1;
+    min-width: 0;
+}
+
+.page-content {
+    padding: 2rem;
 }
