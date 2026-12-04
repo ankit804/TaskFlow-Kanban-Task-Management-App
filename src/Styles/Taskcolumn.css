@@ -1,0 +1,38 @@
+.Taskcolumn {
+    width: 30%;
+    min-height: 50vh;
+    background-color: var(--primary-light);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0,0.2);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, sans-serif;
+}
+
+.column{
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem;
+    background: none;
+}
+
+.column h2{
+    background: none;
+}
+.column button {
+
+    width: 100px;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background-color: var(--primary);
+    color: var(--surface);
+    cursor: pointer;
+    transition: background 0.2s ease;
+
+}
+
+.column button:hover {
+    background: var(--hover);
+    color: black;
+}
