@@ -1,6 +1,6 @@
 .sidebar {
-    width: 18%;
-    height: 100vh;
+    width: clamp(220px, 18vw, 280px);
+    min-height: 100vh;
     flex-shrink: 0;
     display: flex;
     flex-direction: column;
@@ -113,16 +113,55 @@
 
 @media (max-width: 768px) {
     .sidebar {
-        width: 210px;
-        padding: 1.5rem 1rem;
+        width: 100%;
+        min-height: 0;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 0.75rem 1rem;
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
     }
 
     .head-logo {
+        font-size: 1.25rem;
+        white-space: nowrap;
+    }
+
+    .head-logo span {
         font-size: 1.5rem;
     }
 
+    .navlist {
+        flex-direction: row;
+        gap: 0.25rem;
+        margin: 0;
+    }
+
     .navlist a {
-        font-size: 0.9rem;
-        gap: 0.75rem;
+        padding: 0.6rem;
+        white-space: nowrap;
+    }
+
+    .user {
+        display: none;
+    }
+}
+
+@media (max-width: 520px) {
+    .sidebar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .navlist {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .navlist a {
+        gap: 0.4rem;
+        font-size: 0.85rem;
     }
 }

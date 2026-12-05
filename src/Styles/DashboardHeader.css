@@ -1,7 +1,9 @@
 .dash-head {
-    padding: 2rem;
     display: flex;
+    align-items: center;
     justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
 }
 
 .text {
@@ -14,17 +16,22 @@
 }
 
 .btn button{
-    padding: 1rem;
+    padding: 0.75rem 1rem;
     background-color: var(--primary);
     color: white;
     border: none;
     border-radius: 10px;
     cursor: pointer;
-    transition: background 0.3s ease,
-                font 0.3s ease;
+    transition: background-color 0.2s ease;
 }
 
 .btn button:hover{
-    background-color: #c5a8b1;
-    font-size: 16px;
+    background-color: #a83d63;
+}
+
+@media (max-width: 480px) {
+    .dash-head {
+        align-items: flex-start;
+        flex-direction: column;
+    }
 }

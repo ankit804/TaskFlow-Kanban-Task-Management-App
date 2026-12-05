@@ -1,4 +1,5 @@
 import "../Styles/Taskcolumn.css"
+import Task from "./Task";
 
 function Taskcolumn({ text }) {
     return (<>
@@ -10,6 +11,24 @@ function Taskcolumn({ text }) {
             <hr />
             <div className="tasks">
 
+                <Task title="Content-Improve"
+                    description="Improve the content in the about page"
+                    priority="High"
+                    duedate="12/05/2026" />
+
+                
+                <Task title="Content-Improve"
+                    description="Improve the content in the about page"
+                    priority="High"
+                    duedate="12/05/2026" />
+
+
+
+                
+                <Task title="Content-Improve"
+                    description="Improve the content in the about page"
+                    priority="High"
+                    duedate="12/05/2026" />        
             </div>
         </div>
 

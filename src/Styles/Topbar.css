@@ -109,6 +109,12 @@
 }
 
 @media (max-width: 480px) {
+    .top-bar {
+        height: 64px;
+        gap: 0.5rem;
+        padding: 0 0.75rem;
+    }
+
     .top-bar .search {
         width: auto;
         flex: 1;
