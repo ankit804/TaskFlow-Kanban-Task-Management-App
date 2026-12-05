@@ -1,5 +1,6 @@
 .Taskcolumn {
-    width: 30%;
+    flex: 1 0 250px;
+    max-width: 500px;
     min-height: 50vh;
     background-color: var(--primary-light);
     border: 1px solid var(--border);
@@ -20,19 +21,18 @@
     background: none;
 }
 .column button {
-
-    width: 100px;
-
+    min-height: 38px;
+    padding: 0.5rem 0.75rem;
     border: 1px solid var(--border);
     border-radius: 10px;
     background-color: var(--primary);
     color: var(--surface);
     cursor: pointer;
-    transition: background 0.2s ease;
+    transition: background-color 0.2s ease;
 
 }
 
 .column button:hover {
-    background: var(--hover);
-    color: black;
+    background: var(--primary-light);
+    color: var(--text-primary);
 }

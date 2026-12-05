@@ -1,5 +1,8 @@
-.board{
+.board {
     display: flex;
-    gap: 5rem;
-    padding: 2rem;
+    align-items: flex-start;
+    gap: 1.25rem;
+    width: 100%;
+    overflow-x: auto;
+    padding: 0.5rem 0 1rem;
 }
