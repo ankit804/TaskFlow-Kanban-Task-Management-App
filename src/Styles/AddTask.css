@@ -1,0 +1,74 @@
+.add-task {
+    background-color: rgb(148, 169, 169);
+    margin: 0 auto;
+    width: 100%;
+    max-width: 34rem;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    line-height: 20px;
+}
+
+.title,
+.description,
+.duedate,
+.priority {
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+
+}
+
+.title label,
+.description label,
+.duedate label,
+.priority label {
+
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont,
+        'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+
+.title label::after,
+.duedate label::after,
+.priority label::after {
+    content: " *";
+}
+
+
+.title input,
+.description input,
+.duedate input,
+.priority select {
+    padding: 1rem;
+    border-radius: 10px;
+    border: none;
+    margin-top: 10px;
+}
+
+.title input:focus-visible,
+.description input:focus,
+.duedate input:focus,
+.priority select:focus {
+    outline: 1px solid rgb(230, 215, 215);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 1);
+}
+
+.submit input {
+    padding: 1rem;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.submit input:hover{
+    background-color: #a83d63;
+}
