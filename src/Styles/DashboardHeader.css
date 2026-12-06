@@ -29,6 +29,22 @@
     background-color: #a83d63;
 }
 
+.addtask-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    overflow-y: auto;
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.addtask-dialog {
+    width: min(100%, 34rem);
+}
+
 @media (max-width: 480px) {
     .dash-head {
         align-items: flex-start;
