@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "../Styles/DashboardHeader.css"
 import AddTask from "./AddTask.model";
-function DashboardHeader() {
+function DashboardHeader({ onAddTask }) {
     const [addTask,setAddTask] = useState(false)
     
     return (<>
@@ -19,7 +19,10 @@ function DashboardHeader() {
         {addTask && (
             <div className="addtask-overlay" onClick={() => setAddTask(false)}>
                 <div className="addtask-dialog" onClick={event => event.stopPropagation()}>
-                    <AddTask />
+                    <AddTask onSubmit={task => {
+                        onAddTask(task, "To do");
+                        setAddTask(false);
+                    }} />
                 </div>
             </div>
         )}
