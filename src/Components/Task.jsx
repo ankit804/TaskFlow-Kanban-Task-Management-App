@@ -1,7 +1,9 @@
 import { MdModeEditOutline } from "react-icons/md";
 import { MdDelete } from "react-icons/md";
 import "../Styles/Task.css"
+
 function Task({ title, description, priority, duedate }) {
+    
     return (<>
         <div className="task-card">
             <h1>{title}</h1>
