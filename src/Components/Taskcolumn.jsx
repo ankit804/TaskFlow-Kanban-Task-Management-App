@@ -3,7 +3,7 @@ import "../Styles/Taskcolumn.css";
 import Task from "./Task";
 import AddTask from "./AddTask.model";
 
-function Taskcolumn({ text, tasks, onAddTask }) {
+function Taskcolumn({ text, tasks, onAddTask, onEditTask, onDeleteTask }) {
     const [addTask, setAddTask] = useState(false);
 
     function handleAddTask(task) {
@@ -25,10 +25,9 @@ function Taskcolumn({ text, tasks, onAddTask }) {
                     {tasks.map(task => (
                         <Task
                             key={task.id}
-                            title={task.title}
-                            description={task.description}
-                            priority={task.priority}
-                            duedate={task.duedate}
+                            task={task}
+                            onEdit={onEditTask}
+                            onDelete={onDeleteTask}
                         />
                     ))}
                 </div>

@@ -8,8 +8,8 @@ const emptyForm = {
     priority: "Medium",
 };
 
-function AddTask({ onSubmit }) {
-    const [formData, setFormData] = useState(emptyForm);
+function AddTask({ onSubmit, initialTask = emptyForm, submitLabel = "Add task" }) {
+    const [formData, setFormData] = useState(() => ({ ...emptyForm, ...initialTask }));
 
     function handleChange(event) {
         const { name, value } = event.target;
@@ -72,7 +72,7 @@ function AddTask({ onSubmit }) {
                     </select>
                 </div>
                 <div className="submit">
-                    <button type="submit">Add task</button>
+                    <button type="submit">{submitLabel}</button>
                 </div>
             </form>
         </div>
